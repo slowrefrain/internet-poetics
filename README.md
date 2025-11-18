@@ -1,0 +1,2 @@
+# internet-poetics
+collaborative poetry 
